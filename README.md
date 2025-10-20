@@ -1,6 +1,5 @@
 # Sustainable-forest-management
 
-Sustainable Forest Management
 Overview
 This project explores how technology can contribute to sustainable forest management practices. It aims to document innovative solutions and strategies for preserving forest ecosystems while supporting local communities and economies.
 
